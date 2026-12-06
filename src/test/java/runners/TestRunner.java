@@ -23,6 +23,7 @@ import org.junit.runner.RunWith;
 //        tags = "@settings or @valid or @invalid or @search" // Rulează testele care au ORICARE din aceste tag-uri
         tags = ""
 )
+
 public class TestRunner {
     // Această clasă rămâne goală!
     // Ea servește doar ca suport pentru adnotări.

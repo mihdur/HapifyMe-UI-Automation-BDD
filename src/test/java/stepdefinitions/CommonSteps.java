@@ -17,8 +17,10 @@ public class CommonSteps {
         loginPage.openPage();
 
         // Folosim un cont de test valid (hardcodat sau din config)
-        loginPage.login("de.test@qaschool.ro", "Password@12");
-
+        loginPage.login(
+                System.getenv("TEST_EMAIL"),
+                System.getenv("TEST_PASSWORD")
+        );
         System.out.println("--- Background: Login complet. Începe testul de Search ---");
     }
 }

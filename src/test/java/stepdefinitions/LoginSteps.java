@@ -66,6 +66,28 @@ public class LoginSteps {
             // Toată logica complexă e ascunsă în metoda login() din Page Object
             loginPage.login(email, password);
         }
-}
+
+        @When("utilizatorul se autentifică folosind credențiale valide")
+        public void loginWithValidCredentials() {
+
+            loginPage.login(
+                    System.getenv("TEST_EMAIL"),
+                    System.getenv("TEST_PASSWORD")
+            );
+        }
+
+//        @When("utilizatorul se autentifică folosind credențiale valide")
+//            public void loginWithValidCredentials() {
+//
+//                String email = System.getenv("TEST_EMAIL");
+//                String password = System.getenv("TEST_PASSWORD");
+//
+//                System.out.println("TEST_EMAIL configurat: " + (email != null && !email.isEmpty()));
+//                System.out.println("TEST_PASSWORD configurat: " + (password != null && !password.isEmpty()));
+//
+//                loginPage.login(email, password);
+//            }
+    }
+
 
 

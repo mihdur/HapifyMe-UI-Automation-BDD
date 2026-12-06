@@ -5,9 +5,8 @@ Feature: Autentificarea în HapifyMe
 
   @valid
   Scenario: Login cu succes folosind credențiale valide
-    When utilizatorul introduce emailul "de.test@qaschool.ro"
-    And utilizatorul introduce parola "Password@12"
-    And utilizatorul apasă butonul de login
+    Given utilizatorul deschide pagina de login
+    When utilizatorul se autentifică folosind credențiale valide
     Then utilizatorul ar trebui să fie redirecționat către homepage
 
   @invalid
